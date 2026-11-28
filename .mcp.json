@@ -1,0 +1,13 @@
+
+  {
+    "servers": {
+      "biblioteka-mcp": {
+        "type": "http",
+        "url": "http://localhost:5221/mcp"
+      }
+    }
+  }
+
+
+
+
